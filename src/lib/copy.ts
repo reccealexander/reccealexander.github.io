@@ -30,6 +30,7 @@ export const hero = {
   ],
   /** Where to find me, under it. */
   linkedin: "https://www.linkedin.com/in/alexander-recce-27344b31a",
+  github: "https://github.com/reccealexander",
   email: "arecce@caltech.edu",
 } as const;
 
